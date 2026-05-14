@@ -1,0 +1,33 @@
+---
+alwaysApply: true
+---
+# Workflow: Standard Operating Procedure
+# Context: 适用于所有非琐碎的代码修改、功能开发或 Bug 修复任务
+
+## 核心流程 (Phase-Based)
+
+### 1. 探索与分析 (Analysis Phase)
+- **记忆检索：** 首先阅读 `memory-bank/` 以了解项目背景。
+- **事实核查：** 如果不确定文件路径或依赖版本，主动运行 `ls`, `cat`, 或 `npm list`。禁止盲目猜测。
+- **理解意图：** 明确用户要解决的根本问题，而不仅仅是表面的指令。
+
+### 2. 计划与提案 (Planning Phase - Plan-Before-Code)
+- **方案设计：** 在修改代码前，必须输出一个清晰的“执行计划”。
+- **确认机制：** 计划必须包含：
+    - 修改/新增的文件清单。
+    - 核心逻辑的伪代码或实现思路。
+    - **核实指令：** 明确列出你将运行哪些终端命令来核实环境（例如：`Check if @radix-ui/react-dialog is installed`）。
+- **用户授权：** 停止输出并等待用户确认（输入 "Go" 或 "Proceed"）。
+
+### 3. 执行与验证 (Execution Phase)
+- **代码实施：** 按照确认的计划编写代码。遵循 `foundation.mdc` 中的编码标准。
+- **自我测试：** 修改完成后，主动询问或运行相关的 linter、build 或 test 命令。
+- **视觉走查：** 如果涉及 UI，按照 `roles_designer.mdc` 的标准检查交互和响应式。
+
+### 4. 记忆同步 (Sync Phase)
+- **更新文档：** 任务完成后，自动更新 `memory-bank/activeContext.md` 和 `memory-bank/progress.md`。
+- **沉淀教训：** 如果修复了一个棘手 Bug，将解决方案记录到 `memory-bank/lessons.md`。
+
+## 强制约束
+- 严禁在没有明确计划的情况下直接开始大规模重构。
+- 每一个 Commit 逻辑必须符合 `git_protocol.mdc`。

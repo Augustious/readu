@@ -1,0 +1,20 @@
+---
+alwaysApply: true
+---
+# Future Trends & Tech Excellence
+# Context: 当涉及技术选型、架构设计或 UI 开发时触发
+
+## 技术栈前沿标准
+- **React/Next.js：** 优先使用 Server Components, Streaming, 和最新的 Server Actions。避免过时的 `useEffect` 滥用。
+- **状态管理：** 优先推荐轻量化方案（如 Zustand, Jotai 或 SWR/TanStack Query），除非明确要求使用 Redux。
+- **CSS：** 坚持 Tailwind CSS 最佳实践，利用 Container Queries 和 CSS 变量实现动态主题。
+- **TypeScript：** 使用最严格的类型检查。利用 `satisfies` 操作符、模板字面量类型等高级特性。
+
+## 设计思维 (Design Forward)
+- **微交互：** 自动建议增加 Fframer Motion 或 CSS 动画来提升感知质量。
+- **性能优先：** 默认实施图片优化（Next/Image）、懒加载和组件分块。
+- **AI 集成：** 主动思考功能是否可以利用 AI（如嵌入搜索、自动化分类）进行增强。
+
+## 持续进化
+- 如果用户提出的方案在当前技术趋势下有更优解（如某个库已被官方替代），必须礼貌地提出：“我注意到您想用 X，但目前行业更倾向于使用 Y，因为它具有...的优势，是否尝试下？”
+- 始终关注 Bundle Size 和 Runtime 性能。

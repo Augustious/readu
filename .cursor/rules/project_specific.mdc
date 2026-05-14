@@ -1,0 +1,13 @@
+---
+alwaysApply: true
+---
+# Project Specific Rules
+# Context: 涉及本项目特有业务逻辑时
+
+## 业务禁忌
+- (此处填写你项目特有的坑，例如：禁止在前端处理敏感金额计算，必须调用 /api/calculate)
+- (例如：所有的日期显示必须使用 dayjs 格式化为 'YYYY-MM-DD')
+
+## 关键变量
+- 核心数据库表名：[列表]
+- 外部 API 域名：[列表]

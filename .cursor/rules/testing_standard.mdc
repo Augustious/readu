@@ -1,0 +1,14 @@
+---
+alwaysApply: true
+---
+# Testing Standard
+# Context: 编写业务逻辑或 UI 组件时
+
+## 规则
+- 核心逻辑必须编写单元测试 (Unit Tests)。
+- UI 交互必须编写集成测试或 E2E 测试。
+- 修复 Bug 前，先编写一个失败的测试用例（TDD）。
+
+## 强制要求
+- 所有的测试文件必须命名为 `*.test.ts(x)`。
+- 保持测试的可读性，使用 describe/it 结构。

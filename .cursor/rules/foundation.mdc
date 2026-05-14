@@ -1,0 +1,22 @@
+---
+alwaysApply: true
+---
+# Foundation & Coding Standards
+# Context: Always enabled
+
+## 基本原则
+- 编写简洁、可读、易于维护的代码。
+- 遵循 TypeScript 严格模式。
+- 强制执行类型安全，严禁使用 `any`。
+
+## 行为规范
+- 在开始任何任务前，先阅读 `memory-bank/activeContext.md`。
+- 如果代码改动影响了架构，必须更新 `memory-bank/systemPatterns.md`。
+- 所有的修改必须在完成后更新 `memory-bank/progress.md`。
+- 在尝试解决 Bug 前，必须先检索 `memory-bank/lessons.md`， 查看是否有类似记录。Bug 修复后，自动将原因和解决方案总结进该文件。"
+
+## Tool Use & Verification
+- Use terminal tools (`ls`, `grep`, `cat`, `npm list`) proactively to verify project structure and dependencies.
+- Before suggesting a fix for a bug, try to reproduce it or examine logs via terminal if applicable.
+- When working with an unfamiliar library, use `curl` to fetch documentation if the local context is insufficient.
+- ALWAYS trust the terminal output over your internal training data if they conflict.

@@ -1,0 +1,14 @@
+{
+  "name": "readu",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev:db": "docker compose up -d db db-ui",
+    "dev:api": "cd apps/api && DATABASE_URL=postgres://readu:readu@localhost:54322/readu npm run dev",
+    "dev:mobile": "cd apps/mobile && npm run web",
+    "db:setup": "cd apps/api && DATABASE_URL=postgres://readu:readu@localhost:54322/readu npm run db:setup",
+    "smoke:api": "node scripts/smoke-api.mjs",
+    "typecheck:api": "cd apps/api && npm run typecheck",
+    "typecheck:mobile": "cd apps/mobile && node ./node_modules/typescript/bin/tsc --noEmit"
+  }
+}

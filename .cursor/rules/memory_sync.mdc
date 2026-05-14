@@ -1,0 +1,10 @@
+---
+alwaysApply: true
+---
+# Memory Bank Sync
+# Context: 当任务完成或会话即将结束时
+
+## 指令
+- 在每个任务结束时，主动询问：“我是否需要更新 Memory Bank 以反映最新的进度？”
+- 自动更新 `activeContext.md` 和 `progress.md`。
+- 确保 `techContext.md` 反映了当前最新的依赖库。
